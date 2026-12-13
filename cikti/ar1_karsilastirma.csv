@@ -1,0 +1,8 @@
+terim,edf,p_duzeltmesiz,edf_ar1,p_ar1
+s(net_GWh),11.23,0,11.98,0
+s(Gunes_GWh),6.52,0,7.3,0
+s(Ruzgar_GWh),8.09,0,1,3.28e-6
+s(saat_num):mevsimkis,8.92,0,9.3,0
+s(saat_num):mevsimilkbahar,9.58,0,9.73,0
+s(saat_num):mevsimyaz,9.71,0,9.75,0
+s(saat_num):mevsimsonbahar,9.17,0,9.5,0

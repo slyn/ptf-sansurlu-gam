@@ -1,0 +1,19 @@
+slayt,slayt_adi,dosya,hedef,var_mi,kopyalandi,sha256
+9,"Saatlik PTF, ham veri",02_saatlik_ptf.png,cikti/sunum/s09_02_saatlik_ptf.png,TRUE,TRUE,78abc93633c90c8bb4c4778f8c9e4c20d98ce49122847389a13a628d62b8add3
+10,Kaynak bazında üretimin gün içi dağılımı,03c_kaynak_saat.png,cikti/sunum/s10_03c_kaynak_saat.png,TRUE,TRUE,89a0039aaaaf4432b8e84a8d70aba51e9eadc91888544105eefcc98d90e41823
+11,Kaynak bazında üretim ve PTF,03b_kaynak_ptf.png,cikti/sunum/s11_03b_kaynak_ptf.png,TRUE,TRUE,a7365be4614672816d6482adaad19701b1434aa0b519ae072335f62ce53156f4
+12,Korelasyon ısı haritası,14_korelasyon_isi.png,cikti/sunum/s12_14_korelasyon_isi.png,TRUE,TRUE,7eaef22855a8d822da2bbf2ab879bc11473770ffc3aa9f344268d4233c7ea1cd
+13,PTF ve net talep,04_ptf_net_talep.png,cikti/sunum/s13_04_ptf_net_talep.png,TRUE,TRUE,94101aa171784d7f935ad7e5678e8776e3b6ef47a82219368202d7de5f647430
+14,"PTF ve net talep, güneş/rüzgâr renkli",15_ptf_net_renkli.png,cikti/sunum/s14_15_ptf_net_renkli.png,TRUE,TRUE,62fc6dc01670befaa8b68859b1a6e6e091fffe7a576f2f435c66eddf481981bd
+15,Ekim 2026: PTF ve net talep,16_ekim_zaman.png,cikti/sunum/s15_16_ekim_zaman.png,TRUE,TRUE,5a1587178e6b90594d31526ef4402d3f95b00a9af8c69710f6e9a5ff6de8bec3
+16,PTF limit dönemlerine göre dağılım,01_ptf_dagilim.png,cikti/sunum/s16_01_ptf_dagilim.png,TRUE,TRUE,3a196d53d9a76c7f54812b92ca7bd4bda0063bcf1200efde1f18058678d5ee6a
+17,Kutu grafikleri ve uç değerler,18_kutu_uc.png,cikti/sunum/s17_18_kutu_uc.png,TRUE,TRUE,5fb9267424bb5e8a3b036566790442d516f17865c259435c1deda4171ca46419
+20,GAM: baz fonksiyonları,gam_baz.png,cikti/sunum/s20_gam_baz.png,TRUE,TRUE,0c8e475628537e27fd1a8df6d5f2b396b8f36a05d97e10f9fcb3582e95647223
+21,Motosiklet örneği,19_motosiklet.png,cikti/sunum/s21_19_motosiklet.png,TRUE,TRUE,9e3d0a78bf2a45726c114d80c9f258e16155e7c9f89dbbf26470c3d9d25d4a6d
+22,GAM: ceza parametresi,gam_ceza.png,cikti/sunum/s22_gam_ceza.png,TRUE,TRUE,3efd17a07e830cc4c8b5bf0dc29fc6c6d5e03543c3d0da22b7cffa8d2bacf3fc
+25,Polinom derecesi,05_polinom_derece.png,cikti/sunum/s25_05_polinom_derece.png,TRUE,TRUE,3701e4f0e1d2e4d0700d9f0a83ae068ea18a3711b855857c8e7e0ce2b5519775
+27,Test dönemi tahminleri,07_test_tahmin.png,cikti/sunum/s27_07_test_tahmin.png,TRUE,TRUE,65d3abfde6d586fd1019ea439faac75ffe4d5d7fbf92fc6777ddcf3d4e200e75
+28,"Net talep eğrileri, dört model",08_model_egrileri.png,cikti/sunum/s28_08_model_egrileri.png,TRUE,TRUE,4d85c435c338e18914706db87ce88a3cc652849df4261b643764e0e0a85b3b2c
+29,gam.check,11_gam_check.png,cikti/sunum/s29_11_gam_check.png,TRUE,TRUE,e68892436fe1eda896b0fd06d5f829c34e97dd43385372919c28b19f80222b6e
+30,ACF ve AR(1) düzeltmesi,12_acf.png,cikti/sunum/s30_12_acf.png,TRUE,TRUE,7f62e5f49efa5deb22cc67a6c132bc44d35fb4f88bbe215d90c9136d06c4d785
+31,1 GWh ek üretimin etkisi,10_etki_net_talep.png,cikti/sunum/s31_10_etki_net_talep.png,TRUE,TRUE,d097a2568bf88cefa7580b9a00eab30d69f3292550842ce6d240e5865f6df4b7
