@@ -10,10 +10,10 @@ slayt,slayt_adi,dosya,hedef,var_mi,kopyalandi,sha256
 17,Kutu grafikleri ve uç değerler,18_kutu_uc.png,cikti/sunum/s17_18_kutu_uc.png,TRUE,TRUE,5fb9267424bb5e8a3b036566790442d516f17865c259435c1deda4171ca46419
 20,GAM: baz fonksiyonları,gam_baz.png,cikti/sunum/s20_gam_baz.png,TRUE,TRUE,0c8e475628537e27fd1a8df6d5f2b396b8f36a05d97e10f9fcb3582e95647223
 21,Motosiklet örneği,19_motosiklet.png,cikti/sunum/s21_19_motosiklet.png,TRUE,TRUE,9e3d0a78bf2a45726c114d80c9f258e16155e7c9f89dbbf26470c3d9d25d4a6d
-22,GAM: ceza parametresi,gam_ceza.png,cikti/sunum/s22_gam_ceza.png,TRUE,TRUE,3efd17a07e830cc4c8b5bf0dc29fc6c6d5e03543c3d0da22b7cffa8d2bacf3fc
+22,GAM: ceza parametresi,gam_ceza.png,cikti/sunum/s22_gam_ceza.png,TRUE,TRUE,40a1e4580dbbfa78482f95638706bb34e3a339e4d7c0fb3a58ad4f8c86d0535b
 25,Polinom derecesi,05_polinom_derece.png,cikti/sunum/s25_05_polinom_derece.png,TRUE,TRUE,3701e4f0e1d2e4d0700d9f0a83ae068ea18a3711b855857c8e7e0ce2b5519775
-27,Test dönemi tahminleri,07_test_tahmin.png,cikti/sunum/s27_07_test_tahmin.png,TRUE,TRUE,65d3abfde6d586fd1019ea439faac75ffe4d5d7fbf92fc6777ddcf3d4e200e75
-28,"Net talep eğrileri, dört model",08_model_egrileri.png,cikti/sunum/s28_08_model_egrileri.png,TRUE,TRUE,4d85c435c338e18914706db87ce88a3cc652849df4261b643764e0e0a85b3b2c
+27,Test dönemi tahminleri,07_test_tahmin.png,cikti/sunum/s27_07_test_tahmin.png,TRUE,TRUE,b204517dd8e2cf7fac0773103a7bc2f2aa4afb0d1ed93630e7fc79e6adc3477d
+28,"Net talep eğrileri, dört model",08_model_egrileri.png,cikti/sunum/s28_08_model_egrileri.png,TRUE,TRUE,c0f5e02a3d199bb8324102598622d620b89c4210ba1d426ad9734e41d1a6feb0
 29,gam.check,11_gam_check.png,cikti/sunum/s29_11_gam_check.png,TRUE,TRUE,e68892436fe1eda896b0fd06d5f829c34e97dd43385372919c28b19f80222b6e
 30,ACF ve AR(1) düzeltmesi,12_acf.png,cikti/sunum/s30_12_acf.png,TRUE,TRUE,7f62e5f49efa5deb22cc67a6c132bc44d35fb4f88bbe215d90c9136d06c4d785
-31,1 GWh ek üretimin etkisi,10_etki_net_talep.png,cikti/sunum/s31_10_etki_net_talep.png,TRUE,TRUE,d097a2568bf88cefa7580b9a00eab30d69f3292550842ce6d240e5865f6df4b7
+31,1 GWh ek üretimin etkisi,10_etki_net_talep.png,cikti/sunum/s31_10_etki_net_talep.png,TRUE,TRUE,b776532e51ea4736e3ed0c5f4237529a5cd6a16fe45f9536b4bd8ebbc4b1c081
